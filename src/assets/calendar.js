@@ -107,6 +107,13 @@ export default [{
       time: '7–10 PM'
     },
     {
+      day: 19,
+      venue: 'Winnie\'s Jazz Club',
+      url: '//winniesjazzclub.com',
+      band: 'Ben Cliness Trio',
+      time: '4:30–6:45 PM'
+    },
+    {
       day: 20,
       venue: 'Church of the Ascension',
       url: '//ascensionchurchnyc.org',
