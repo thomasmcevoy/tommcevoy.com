@@ -115,13 +115,6 @@ export default [{
     },
     {
       day: 20,
-      venue: 'Church of the Ascension',
-      url: '//ascensionchurchnyc.org',
-      band: 'Jazz Vespers',
-      time: '6–7 PM'
-    },
-    {
-      day: 20,
       venue: 'Berlin',
       url: '//berlin.nyc',
       band: 'John William Watkins band',
